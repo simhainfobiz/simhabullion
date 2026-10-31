@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ttGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE89E" />
+      <stop offset="30%" stop-color="#E5BE62" />
+      <stop offset="60%" stop-color="#C59632" />
+      <stop offset="100%" stop-color="#7A540E" />
+    </linearGradient>
+    <linearGradient id="ttBevel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFEBB0" />
+      <stop offset="100%" stop-color="#8E6314" />
+    </linearGradient>
+    <filter id="ttShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  <ellipse cx="200" cy="245" rx="120" ry="18" fill="#000000" opacity="0.6" filter="blur(6px)" />
+
+  <g filter="url(#ttShadow)">
+    <!-- Base 3D Body with classic rounded biscuit bar corners -->
+    <rect x="120" y="70" width="160" height="150" rx="18" fill="#6A470B" />
+    <rect x="124" y="66" width="152" height="146" rx="16" fill="url(#ttBevel)" />
+    <rect x="128" y="72" width="144" height="134" rx="14" fill="url(#ttGoldGrad)" stroke="#FFE89E" stroke-width="0.8" />
+  </g>
+
+  <!-- Surface Reflection -->
+  <path d="M132 76 Q200 68 268 76 L264 100 Q200 92 136 100 Z" fill="#FFFFFF" opacity="0.22" />
+
+  <!-- Traditional Ten Tola Dubai Stamp -->
+  <g transform="translate(182, 86) scale(0.18)" opacity="0.9">
+    <circle cx="100" cy="100" r="95" fill="none" stroke="#483207" stroke-width="6"/>
+    <path d="M100 48 L122 52 L142 66 L148 84 L142 104 L132 118 L122 126 L124 112 L132 100 L134 84 L126 70 L114 60 Z" fill="#483207"/>
+    <path d="M100 48 L78 52 L58 66 L52 84 L58 104 L68 118 L78 126 L76 112 L68 100 L66 84 L74 70 L86 60 Z" fill="#483207"/>
+  </g>
+
+  <text x="200" y="128" font-family="'Cormorant Garamond', Georgia, serif" font-size="14" font-weight="700" fill="#3D2A05" text-anchor="middle" letter-spacing="3">SIMHA</text>
+  <text x="200" y="146" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="800" fill="#2E1F03" text-anchor="middle" letter-spacing="2">TEN TOLAS</text>
+  <text x="200" y="162" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="#4A3408" text-anchor="middle" letter-spacing="1.5">999.0 &middot; 116.64 g</text>
+  <text x="200" y="178" font-family="'Plus Jakarta Sans', sans-serif" font-size="8" font-weight="600" fill="#5F420B" text-anchor="middle" letter-spacing="2">DUBAI &middot; UAE</text>
+  <text x="200" y="196" font-family="'IBM Plex Mono', monospace" font-size="8" font-weight="600" fill="#FFE89E" text-anchor="middle">TT-999-5281</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E2442" />
+      <stop offset="50%" stop-color="#071324" />
+      <stop offset="100%" stop-color="#030A14" />
+    </linearGradient>
+    <linearGradient id="mintedGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2B8" />
+      <stop offset="35%" stop-color="#FBBA03" />
+      <stop offset="70%" stop-color="#D49B02" />
+      <stop offset="100%" stop-color="#8E630D" />
+    </linearGradient>
+    <filter id="certiShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000" flood-opacity="0.75" />
+    </filter>
+  </defs>
+
+  <ellipse cx="200" cy="255" rx="110" ry="16" fill="#000000" opacity="0.6" filter="blur(6px)" />
+
+  <!-- CertiPack Security Card (Credit card format) -->
+  <g filter="url(#certiShadow)">
+    <rect x="110" y="40" width="180" height="220" rx="12" fill="url(#cardGrad)" stroke="#FBBA03" stroke-width="1.2" stroke-opacity="0.4" />
+  </g>
+
+  <!-- Holographic Security Thread Line -->
+  <line x1="120" y1="65" x2="280" y2="65" stroke="#FBBA03" stroke-width="0.7" stroke-dasharray="4 2" opacity="0.5" />
+  <text x="200" y="58" font-family="'Cormorant Garamond', Georgia, serif" font-size="10" font-weight="700" fill="#FBBA03" text-anchor="middle" letter-spacing="2">SIMHA CERTIPACK SECURITY</text>
+
+  <!-- Minted Bar Well (Indented cavity) -->
+  <rect x="150" y="80" width="100" height="135" rx="6" fill="#040910" stroke="#000" stroke-width="2" />
+
+  <!-- Inside Minted 100g Bar -->
+  <rect x="154" y="84" width="92" height="127" rx="4" fill="url(#mintedGold)" stroke="#FFEAA0" stroke-width="0.8" />
+  
+  <!-- Mirror Surface Sheen -->
+  <path d="M156 86 L244 86 L230 115 L156 115 Z" fill="#FFFFFF" opacity="0.25" />
+
+  <!-- Minted Details -->
+  <text x="200" y="115" font-family="'Cormorant Garamond', Georgia, serif" font-size="11" font-weight="700" fill="#4B3508" text-anchor="middle" letter-spacing="2">SIMHA</text>
+  <text x="200" y="132" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#3D2904" text-anchor="middle" letter-spacing="1">100 g</text>
+  <text x="200" y="148" font-family="'Plus Jakarta Sans', sans-serif" font-size="8" font-weight="700" fill="#4B3508" text-anchor="middle" letter-spacing="1">FINE GOLD 999.9</text>
+  <text x="200" y="195" font-family="'IBM Plex Mono', monospace" font-size="7" font-weight="600" fill="#4B3508" text-anchor="middle">SN: SB-100-8831</text>
+
+  <!-- Card Assay Guarantee -->
+  <text x="200" y="235" font-family="'Plus Jakarta Sans', sans-serif" font-size="8" font-weight="600" fill="#94A3B8" text-anchor="middle" letter-spacing="1">ASSAYER: SIMHA REFINERY DUBAI</text>
+  <text x="200" y="248" font-family="'IBM Plex Mono', monospace" font-size="7.5" fill="#FBBA03" text-anchor="middle" letter-spacing="1">TAMPER-EVIDENT &middot; 0% UAE VAT</text>
+</svg>

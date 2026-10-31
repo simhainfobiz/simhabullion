@@ -1,0 +1,34 @@
+{
+  "name": "simha-bullion-portal",
+  "version": "1.0.0",
+  "description": "Institutional Physical Precious Metals Trading Desk & Sovereign Bullion Clearing Portal",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "bullion",
+    "gold",
+    "precious-metals",
+    "trading-desk",
+    "dubai",
+    "dmcc",
+    "xauusd"
+  ],
+  "author": "Simha Precious Metals",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "compression": "^1.7.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "lightweight-charts": "^5.2.1"
+  }
+}
